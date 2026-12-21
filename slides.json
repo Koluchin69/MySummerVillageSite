@@ -1,5 +1,13 @@
 [
   {
+    "type": "video",
+    "src": "",
+    "poster": "https://cdn4.telesco.pe/file/uG61TA_a3y4njMQ0OV6-jmfG5jKuMlPWgaiYHtt-l1-puGqSqpFJTcXbWtYAjEA8VT8NHPzLrg6jWiu_NeY0aXbugw2gbfftr4VmE3vBxBoB2028DuvlrYTsshSkuMnyMK4KaTrRu_6uHqb2eUF7NlYCpeDJ1VvOpsice6HhyY97P0ygB1PCSioH60I_gJ044fraL80IrkCfdklju5NZp_LCkXWlbs5Cxf1WTmMbBIyD5wIOXFwcO07gXjQt3ddb33OjmHpIDF0jJRnB-uP1J9tRGe3ZVjmJVxV6a508QDtJbZMdLr0uof9XAlVfyTeRWspm-nYYE37u2_zKVQrxig",
+    "link": "https://t.me/MSVgame/591",
+    "text": "Продолжаю улучшать графику: добавил нормальный дождь, стекающие капли на кузове и стёклах, а также дворники. У дворников будет рабочая омывайка, которая будет использоваться, если лобовое или заднее стекло залепит грязью и она будет мешать обзору.\n\nТакже я активно занимаюсь оптимизацией, чтобы даже на самых старых ноутбуках игра работала в играбельные 60 FPS.\n\nЯ проводил тесты на старом ноутбуке которому около 10 лет:\n4 гб озу\nintelCore i3-4030U\n1GB видеоадаптер \nNVIDIA GeForce 820M (980MB)\n\nНа минимальной графике выдало стабильные и плавные 60 FPS без VSync как в ясную погоду так и в дождь, на средних уже под 30 FPS поэтому продолжаю заниматься оптимизацией.",
+    "date": "2026-12-21T13:27:11+00:00"
+  },
+  {
     "type": "image",
     "src": "https://cdn4.telesco.pe/file/VAWD1W_2EWsvAJLDdGobY5mxHkG-i06U2QCcBeo-rb3Ax1rBEn_-PD6fTV6j-OQKb8ZF9a9thaLt44t_RNnxvLpm61oXLZUlM7VnX5Qf0OSyCF-T8b6MgHKS_8Ywcn1-cZfQ1h-rPVeDWYOV4dsNfD9Mo2SMf0msXH5TgfFCEJGpno4VO4tyh6-vVJWLlq_xZsE7vT8Qzso3O9qLaswqeE3YnZw6Wd9J4FUpVBroSVvG1XWtjC7COOxhL_pJ941LVdFTt8n9AJ5rfQDMHE9_jH9AH6HebmGZMbH9OXQrSAkjak3rdXPuhYvoT9_2oWbfYCNj_PymN7l83sfJoOYQDQ.jpg",
     "link": "https://t.me/MSVgame/587",
@@ -29,51 +37,43 @@
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/djfnQwdDriXTGZkf4rA5XVFW-RirbxSXQ5Zs2Xyvss9DdJ7AMJFSNRsVgZ_Aq-L-sUvPeXxo6eePq74HDxPU-vQtHqyNlephrqZdSzCmHk3DDxx83Q52N1e96scLwzkSJzo6P5ierdb6LhaAQwD_HhGUMap9OwWqAFtfv7VhfP5SE3YB2ZpThC8KoMvuqaNNIG8GFITu4V7-I_W0BQdi6CjedzcxPxvl8cAZzXyuY2l9Yl5sVafiHbHmjhvOL6RmNOxtA5Rtp0rk87FCV3w6sqhBWq6BMy3hf84am6Hx9I7WqB6vJswRH7RBlhMoarKOcmPGK_eo0PLJRDDdYfOPOw.jpg",
+    "src": "https://cdn4.telesco.pe/file/bi-q55PUxq9XMx4ci17pU1Qs_YOnbG6HZOE1dmNgYkYMpFJfY6G9wajYzQedyytQqjseNq6ymAV6Ng8SSiW2qB7vqYt7Qvab_qubmw8JLS49nxPM0AO3r4qRsQM9UpH660G9UNhAe3E-dRuQ3SiEgP6o5Pcli-IRU9yin6fEW6DZPS4OPn5fpgJNb52NajJovoXpqxWlknX3vz1e6GLdtWFxcC49FDJ-2LZuIKyn5RIsZJhte1nyaH9RU0R7JmNHVXvOpOpLRuXJJobGhyqqXC7gIrDLDnMxO03hWS6cGlbxO_evgmVkeL_911yAUCd04zB0TnVh71rbRqm2_3Vtgw.jpg",
     "link": "https://t.me/MSVgame/585",
     "text": "Физика управления и поведения подвески ВАЗ-2109, взаимодействие грязи с колёсами и кузовом, а также система деформации автомобиля сейчас работают просто отлично.\n\nТакже я активно работаю над погодными условиями. В дождливую и ясную погоду будет отличаться не только сцепление с дорогой, но и количество грязи, разлетающейся из-под колёс, а также интенсивность её налипания на кузов автомобиля.\n\nПосты возможно, будут выходить чаще. От вас как и прежде жду актива, и не буду против звездочек ⭐️",
     "date": "2026-12-17T16:43:01+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/fbq1Wz1ElVBh3_zd3IFVn2UHs0-78hfIUSufkPzM3hovLJrrD78I_oJi0_yXTFIYzAmOPqPHUukl6oYsjaDO-DQ8aXA9jJz2ThUuaKhVuSukknrqAEEyP39d3GfxAzol0uXj-kvSc3GAJDvfrQMW97TZ0nOGf0mgX9x2CJWgeRqy2NNy7AG1OadJL58EoEwZ2GhkElgk47wBrqh5CIzDf0La9s4DsXCvB-6j_Z7toqnQzRWHBacfu3OrdHpC4HyYj8zEVDMp3uNkNk5LL09raRmv6AYXuEJmUfW-QZ6J-3Gw6K2ayv9zdz_VteLCGb8W2k9W_8O4A5tISzDGAVv_PA.jpg",
+    "src": "https://cdn4.telesco.pe/file/FdroOiZRxhNlyIaZlpftSQP0YBf5QLVW4_Aa9UZyWe7IRTnv2VF8cxjsb9zfshgGttvjUdKd8E5twtFTFQ9OhYQbo7FI350wvIejAVPv8Ob1Fq4veQs01fMKqtp_ralvf1_wxhvvvSZWzAWzSvczqWC_pLH5N6ShTK1-3QUiEvoSsLBJvZ61FGb3HF3wUgIIgMZZbvQ6hnKgshm5voCq71Dk0Hhld8LYU4wT-6mFKwxTc57hk5qeMvG_uDzIxvHDLrLkIoOmQcJ4FQxvly0qUq_VV3LP5LcwT3SD6RSFskPPSNer9m_iSHZg90X4gTTe9J6U6F-fsgZERIuAEUnYEg.jpg",
     "link": "https://t.me/MSVgame/586",
     "text": "Физика управления и поведения подвески ВАЗ-2109, взаимодействие грязи с колёсами и кузовом, а также система деформации автомобиля сейчас работают просто отлично.\n\nТакже я активно работаю над погодными условиями. В дождливую и ясную погоду будет отличаться не только сцепление с дорогой, но и количество грязи, разлетающейся из-под колёс, а также интенсивность её налипания на кузов автомобиля.\n\nПосты возможно, будут выходить чаще. От вас как и прежде жду актива, и не буду против звездочек ⭐️",
     "date": "2026-12-17T16:43:01+00:00"
   },
   {
-    "type": "video",
-    "src": "",
-    "poster": "https://cdn4.telesco.pe/file/QEMePtJEB8AxwjKcyUkrU1OGyxHWZpYXv8391fd40Y58yp11_R-ftpPK88uV680sXyRDQbBl1bjUluWgIyWuJPKW3gCUpAGINhaZHtStI-TY4-M4bNQR-C9ai-lGGSO538VDNsX8m65gJrNflmyQZVWilMWivlS1ci482PZFYdlChZOiep11e1CBm91unNpfSWLK7Szl16v8prPtbqOQm70Y0TCe2tj_csbtZ3ZCoG-oSbsq0up61c3sFuKOPrYexaqYNmOMPtzbdlELE2IsWyCPMF_WUnK2NRiottMENq5b26CB8XcZGJkFgfR66x0yewcryPJFbmD0c2ur2MfuGA",
-    "link": "https://t.me/MSVgame/584",
-    "text": "Физика управления и поведения подвески ВАЗ-2109, взаимодействие грязи с колёсами и кузовом, а также система деформации автомобиля сейчас работают просто отлично.\n\nТакже я активно работаю над погодными условиями. В дождливую и ясную погоду будет отличаться не только сцепление с дорогой, но и количество грязи, разлетающейся из-под колёс, а также интенсивность её налипания на кузов автомобиля.\n\nПосты возможно, будут выходить чаще. От вас как и прежде жду актива, и не буду против звездочек ⭐️",
-    "date": "2026-12-17T16:43:01+00:00"
-  },
-  {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/o6ARrTtbZwEMCuWFaVA3Up39HkW1KhPLfx89ethrgXDgatrZ0jgmOUyn6dPxknRcekygQxBB2sJL8IDRIEQ6QSpUO7fwc3Jl1A7tZSsmZOrFjj9QHVSJ287VpwOuDg_V2-sfcaP8ITQiqy0YApo32fWx4ZBQjYCOy6wzICzR8GlE-V022WKj4eKJTAyylr9f2qRw5gEV5ktMes4k6TljbV_dBb9ruh49tPud1kZwluwnkJjyxmogrAf_7hVcnYKKl6Ypsdyk0Cio1-YoGzkdZJwBCPPuHN9INpcmJ7zuegcTPIAgUpVxf_t2VynQms1B6tRIuRg5RirqyJq5KcTZdg.jpg",
+    "src": "https://cdn4.telesco.pe/file/NgeXY05AC1hUXpsW5ITRvmvNDwEh5lf9XEHigqUAuVcsiuNi-D4qGeGi90iXsYnN35D2UP2SGs78cBht23OjvMfPWsygoFUanSVocZK1bZLaEGNxszVoRja3R_Sx0pM4UJKL0y6__NM_nLFgZrWgPt3f1yNkqndoPKdnvkxtdUs5vyeEyf-hK6tnr6yV9RpLt_A1kyUB6c9AbY7DyFuMx6gvj_mjwl_ZusXY1eJRcVFkM4fxxU0hbYTjSSWeP11qy1WcKumf1ktAO2SGBGh7V3NXx7VljkD6mIvj1U3qwBbUTgqCZK6zJSTGyLTqosgBPlzbXNJ1MqizZL2sT5jB1g.jpg",
     "link": "https://t.me/MSVgame/581",
     "text": "Сейчас активно веду разработку физики разрушения автомобиля, его поведения на разных дорогах и взаимодействия земли под колесами.\n\nТеперь после аварии по тормозному следу можно будет увидеть, как машина тормозила и земля под колесами разлеталась, а также последствия в виде многочисленных царапин и вмятин на кузове машины, и сломанного забора.\n\nВ общем MSV активно развивается, а от вас прошу актива и поддержки!",
     "date": "2026-12-16T11:53:34+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/qQS6TNUqRa4MaILUhBbkN7l6r5MfFMNg5q_nxSblVSK5qLIUZ7eYzjhJ3Fz8Pl-f1PyxIL-B4Z6rUhrGS83eH5pVnpTbf9Wk2gnmywNihCQZlELUUJ4uq3m9eayFZ7t2Jzdqf-EmVWAb6FBl3Y-MFl6uqTbgxsjkMic-Ls9HmEXrP_I7ZgFEyEBbbJWBPY4Z5Q3CExy9J1_w-6Y4n3HYmKneLjUCSMU6pxQDmdMFfRSyQng_4xd4XdXC26d-Vi8riU4SgdZIyRfzS_j3lvPfVCwkn1LdEqQ4FHoST0H4yQsaTHBgZoBYEV94iSaYTWo11okxPGV9Mun5sq0Jeom7kQ.jpg",
+    "src": "https://cdn4.telesco.pe/file/vNNWhhYHlms1DKhegLI2nn6n-w8kzwbFDNN52COidOdll211Rcd9GM7bnZMxfiPbvl_ahWC6PJgG_AniyekmiSmYLiayvNFotO-y7lr-hL-ckciRsCgnZwT2mPgm2iRIaN5_yOK1YorSPLJ4DwQwILo0S3B1cdd8bv8YN3DFIcbMt1pYY1H-Ynp5bgjUDxArcBRDU_lMnQvaRK36E7DqHkvOLq8oiXw3deR4NTGTak9mO9zT9dW16zyUgV8N91jS0cMkp0kgYJmA8SBUlpVcanySNnEUD61qpTG-wfL5bc55EGXThN75iRYb2SSz9JG4NWBI6_WmdVYt7eFd9Jjh5Q.jpg",
     "link": "https://t.me/MSVgame/582",
     "text": "Сейчас активно веду разработку физики разрушения автомобиля, его поведения на разных дорогах и взаимодействия земли под колесами.\n\nТеперь после аварии по тормозному следу можно будет увидеть, как машина тормозила и земля под колесами разлеталась, а также последствия в виде многочисленных царапин и вмятин на кузове машины, и сломанного забора.\n\nВ общем MSV активно развивается, а от вас прошу актива и поддержки!",
     "date": "2026-12-16T11:53:34+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/n0iUb9CR0xehFGAqICUH-7X_VqbpPSsYk0n6OcnfEwil3FVhveAFuHK7tFOpLPcswGhx9gdracNK7tde5Gzs9WaAfL73NZhzDIUojpvdyDJUU_3L5v8rlJ9EbQbFTtcoppxSDmJsZVU5NOV6u4_8_aV-MErL1vqmFAI4KTp8c2Dxo26gCdxAn6IjgSxTrJ8sd9Bo2LYVA0e-diVKb8-TKVPF_NwjwbahDZgy0lRcwLaZgKvyigr_cfIaJ7e53HMhY_zAkndRj27CUTGt3jTt2-7VAFMClD7eZlEVNbmz_9NpJU82yXhoodxhwLR_BhfJ-N_AVYI9ChWrARz9zcxVyg.jpg",
+    "src": "https://cdn4.telesco.pe/file/OI64I9-HsQXbRmyU3_0eC2L9ZEjjNKmNsbDKbY3Fb3Glc96vavy43tSgbBBVDBDVF2swZt9gxw-mzKoEd2LK4slGMmsyzA2CcWxiCHnTiVhcI5cSE4mDM7ROalsDRqADrP5vJ9nHCJpqcrUGi-M_VCPiEQ10eA49Gw1KSTGRtExjxcO5sHTAUK0P5Gop_ROo6psZyNoblgM-9xeeJlanq8SnIylAYDzjUnifPgH7LVL6_7JvWOS5iX1QhBmUJI9h_rVYJ2Z094MrEu2LEi1jrXjTEHKtVBF-5MzIYqIyWwNoA5E26tsLlbFfGg6JODFS3MQoYL_nTF64W0VVBVhGYg.jpg",
     "link": "https://t.me/MSVgame/583",
     "text": "Сейчас активно веду разработку физики разрушения автомобиля, его поведения на разных дорогах и взаимодействия земли под колесами.\n\nТеперь после аварии по тормозному следу можно будет увидеть, как машина тормозила и земля под колесами разлеталась, а также последствия в виде многочисленных царапин и вмятин на кузове машины, и сломанного забора.\n\nВ общем MSV активно развивается, а от вас прошу актива и поддержки!",
     "date": "2026-12-16T11:53:34+00:00"
   },
   {
     "type": "video",
-    "src": "https://cdn4.telesco.pe/file/d62ea77547.mp4?token=hh9A5DKtrpG1svc05cQTZ_JWpVkaFDAGt6Jf8DCfwJpdqLGF9I-SItCVGfegxM3cpuPxLRsDzcAWL5Bd-U16WEkUAGZmpHRrT5NBGv03XCNZ5BT5IyyDVF9IzNj4xe0WzYHUhMTCuQBJSWwTOvt5lDzVRL8-SWGks977hcl232MuKe6CfJrVtnBuyTqPBJJ_IH-_Tlr9RofPvUnikpqasPn_hhSHg_D0VByn3MZfsJZZlnPAPzzMDuN0TPOIGJD-9wRDXY4y4XqNQLXBnDFvGTQGrh6OLKlJXWEHxZzs7flwYn4YSS5C-oYkeh_U3KwN0XN4SvS6Fxv1Tao9JtMH02gHeYvCffdM6WS1WHz49vmKKgpxq07r3bmB-m2NS5fgDLtAnEb9LjJkUgwj0kwlSeSLvAwvPF8PuxnHd01hi9gw4V58J211CvnAxcXks590P5-RjbAE74FK2S657Peuah7Cw41k-FDYX7cHQTrS7DSJXWRnYixOFTP7zwguto7ZHGAFG3ITP8FDujwI6l6Irjwvjcl2YpWtjaGwDfEYu4s5QBZOLMfHyF-l-XjAZBODVdSddn89PO8Qo7F3vnhlhTuWuN8cAjhGco5dGvvVCRoPbMApGHEE0fc-NNai-xm1EcACIpo8_0-u2x6l7PWYsTfRhUEXmIe5DkHHWC_xj5k",
-    "poster": "https://cdn4.telesco.pe/file/AIersUzidqoHK_3lSJqQY0mJCbF5cXe8IyZofQWKBUXHab1r_75AOYAgMccLN6SPAEZ3HP2WAaPUDeX7WmnXUHV8EZJZ_ArJg2YhWYTTt_yoneUy7UZDcyN7yivQLh-MWcew77Y2QLFwhBMch-aOZ59FVrr8bdUsfa-qxPRmSKxGjzV6kiLGh_pIhVyNCZc7OtfDI6mAdFWBNCEWwzs9QoCxtxpIrwuocOMpOtr0x8jOExAj515vCBauc9YpN1SMrCM0F5kBWp9wmWsB9M9gsW3DYbYtqXO0ng9yklmB6Af84rHTpOP_ccOk0WD6Cgweb4FpmIU6Ev2ihU1L6nrzQw",
+    "src": "https://cdn4.telesco.pe/file/d62ea77547.mp4?token=hh9A5DKtrpG1svc05cQTZ_JWpVkaFDAGt6Jf8DCfwJpdqLGF9I-SItCVGfegxM3cpuPxLRsDzcAWL5Bd-U16WEkUAGZmpHRrT5NBGv03XCNZ5BT5IyyDVF9IzNj4xe0WzYHUhMTCuQBJSWwTOvt5lDzVRL8-SWGks977hcl232MuKe6CfJrVtnBuyTqPBJJ_IH-_Tlr9RofPvUnikpqasPn_hhSHg_D0VByn3MZfsJZZlnPAPzzMDuN0TPOIGJD-9wRDXY4y4XqNQLXBnDFvGTQGrh6OLKlJXWEHxZzs7flwYn4YSS5C-oYkeh_U3KwN0XN4SvS6Fxv1Tao9JtMH018cUjwn_ZHaRR0GG885_DI7CyAGLMT3hhTVO1kMx_vlo9UgSAQQrcM84U7ieg0vuD_OeGFRWv93ql3nWQPwqDTGd90Ja1aWANbBvPer2BURtK0BWt6SJLNPtfHpotPqMcMRTzKVNE5imCjiaHLV6vCtddYmaez35-_yivjuse-Tao9lgVWgWJcFxCyp2dwtKBf_IVAi7u2m3x2S_7B2vHi56I6KFfDXy8fAL6ZzFAMwPNLLvn3z0L68AqsM-vneAd7Rxdn9h6ZCd9tprxgIFIiVwWJqG_EgwThTla3LVYzWpB4KCRdmPJnFpwIi4CyYnZYhlL6oBX1_efYyPrFFhGA",
+    "poster": "https://cdn4.telesco.pe/file/ppewefGQiQdiXY7N6iV7KwagrUrgE5mug1BlzDTnMBNoci0dbx0eJRHusoZjBBf_r2-iu26FBS9A5Lrcy_alDianP-bVGMwlQry5mNq5BD4EOBfI927BpqbAN4Ha7TlvBh57Ds_LFdshnaCc4auUETohDztEHoOtNl7W3TntJLIFW_1cHKrIF-KlPfSbW5aAg4OE9u56TSjwMIhx2LtWKvige1R--zS-oOZsTWkn3U1MIKLQQ7MYUk46dITBUUpoMQncB8e9ZsXeV1lV9mDEMGJhSyGaggQmVl9NXT4jQgjIXLfMwUHHAfp-MS8O5-bSikXu5hPJp8YOPU8QSYdOtg",
     "link": "https://t.me/MSVgame/579",
     "text": "Я решил отказаться от обычных WheelCollider-ов т.к они ведут себя очень не стабильно и вызывают многочисленные баги. Именно поэтому сейчас занимаюсь своей физикой поведения машины и ее подвески.",
     "date": "2026-12-15T12:18:54+00:00"
@@ -120,101 +120,101 @@
   },
   {
     "type": "video",
-    "src": "https://cdn4.telesco.pe/file/b39f0ab0ed.mp4?token=OxGHlKNAB1QZ8iVpjsSMc_cWM8VJlbBTLzBX2shsKzKKyKvvkKXVngavoa8gpO_PvbiCk9LwH4hvl9XSVywMVglAYeXUKC2KRNMYmqgDTCqyQ82233Z5-DOTTarQcPE888h8eVaVmkVgfIqob1lydTiVq8-Dd3E_EyIOq7vjzCEaYq91qq9XKmlhAM9uh36wszWjinxOGhK-T14Gkc4ugK42LhjJxDrptQ5SLjx0hzG1tU9rN3LFWnoG73yWk2qzXdjlaXdojTajf1AM9K4xkDZx__96mV5LMujnFmuXAXwHy2_3lz2gWfz49CoBawgsHCXr3zlp-FcrKEq6PbhAJmvxdM17jIlurOz9r9TJlVaS4JDCE7WXV7Lf87R2Z53DoKztckINSn--vQ-mSpElbWoLChDY_anEVquqrDMdR8SG2-PPiOlS5Jz3Im5qkGC-DYvdSHwVVADn81si-yvIcgRRDN2AT-xHxR-dIwnewgKv8IJuGygKUQdZi1tc3Wz0YuFxftIGYqFwyF-59ochOKq5crjbKJsVz2luxcWWpcrgwxJLfm6TX8uTSVFyy4nvAAHDi0lUmwPKQH3b4KWhPoMVYTH3bO9KuAD2l0UZvIrAo9TVKEGmdyNuEok45VN1E09TxcR7SRinctWK3QI5gf_3MabNtDi7-d3gTZBWv0o",
-    "poster": "https://cdn4.telesco.pe/file/U38HhHqthy1qT0vRVAtLdJx6NnJRr7KkV1yModquV9Jv3R6RLRsvd6K3GhU9vfyEDIZFIhQBm3eNpWGHrxyNPzKYn9zzNX-kLbO25l80r9jueE6SaqEdcyuf3TNCzvPGwOvNGN4G33w_8VjyrpolY5eeOlSrqePWfiGfiKGennqEWRy9RFSL-vD8iUnbZ0Ivjm39h24KuXuwCAnL1XJdZRKQz9fCkTdPcBzAKIZS4vERM2MngRyk_OiGowiwsShlZEUDXwuACLhiZA9TAvdRsdvQ0_JfybCWQqg2WxyRo-Jd8NT8x2YDLrGlzq3Y0N1ACXoR0wfI1NfhMGHyzmOqyA",
+    "src": "https://cdn4.telesco.pe/file/b39f0ab0ed.mp4?token=Suwuddvl6PsOufFXDqJovd8OVh_8xf_SsiwddkzBgKHcqpSDQMV4hKvc3w7ZFU_SeGf32fZN3e0rTeOrsHdPO0te2w2bQvkzrkYRiPqiDiXB8c3Xwptyf4mf1jRPWHhFVU2xRmGzjmmjT7Bk9h3EulThTYDoKEYOwNJQpxtGlsi9xX8Jsvga3ZzUOgDZ91JwMiY_lC2Zu0nyomSQZhITkPwe6nbCQjZ263c69qEGbWRYPW2CcGiLarVmNatfosp_pGlhKTr97mKydVy33TaqblPcUMsrRpWLGH3sOqrlG0PYFtTl4eQVLcVUluqXPT19dc5dEiur2HrrLjrzRRLnpnczNn9F9NBdmTjDFY182M_9vNeH6muO8k15l05JBzm801eMJQI3MPaIOP4qNtjQk2QshoM2gXILpMvYUe07s-yHz48wyKHUePtixj8I277MnIJ2hnp6xUcf9DxIrdFQtXMMzBs37e-7z__tVmaqlHtYN4BzPPeQ9YaKw4WW9doDYLukavtfcyAfu4MJfrKr1AIw2NbSkg18R7h0N46bL3GhIbGi02hd0Oh39xwTcGCX3ORV-qyD5UBqTB3WZIPXAfjT0vCajwMPtZOTnMhIzfGPVGIgDbM--4f28JujyyDMQjEdzgEcNRSJKrVUvOEMB7IH952-pHPSig90qKj3G1A",
+    "poster": "https://cdn4.telesco.pe/file/nR5iBTPrVGBVDsno3JXE4jizNceBIeeEHLVDipyy8NHSNrwnYbkW25jv2r1o5wzOkQ__knE_2FnaMAm-WyPI6ZFn9L3OG0MtIvAhPzEfOBSOaFqV_D4hvjMEkt67nbyyN0n6x6zFzRLbP98Q5c4l29o6dgtG9swRt-sDOPck_sIqVkTMMxQZIdEHI-Xa1NyONBP_RDrJjO3_kgsT7c6jk9YKNb4b8bSspSBAAURQOTqIRE85OEOEcKQ2hhjUuuKR1_pxUapX_AOkoJGaZvzPU66AjXIdCVuAomGdsJkYrfIny3ajs0LAcxKZGXw_YAifHeWdoWJGRt5PiU-J77K4OQ",
     "link": "https://t.me/MSVgame/569",
     "text": "Начинаю делать трафик, а также делаю звуки которые создают атмосферу деревни.\n\nТакже напоминаю про опрос выше.",
     "date": "2026-11-28T10:46:16+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/Dg1h7_90QudRPoRZriD0nfqClN6mMznBMtqGBn_dStjR3I-B0M3AL26hRzphb6DfyQxapjD58YmVjI1UQXoOt1cFjcKvAUL9eltp2IPbclLiUK4h07402n4jH5JeKxghg5yN0xsnOJNJ1VvCarcw-UiuXeDq0QP2w2Z5SKvF-fwHTgfZQAMzPfwReswdsGci644LYRhFdkT6FS1CTlUNKomMFEhr2Dlp-2QyzA2E5_8ue-XEw8vbFEdgZxAYl3rzWCOyvfYEDhwpvxHVvko4I4qD85XY_c251tBQjRziuo5WuJlAwXe88noj-l2X_5-alG4F5vGr4G074u_1Qeqd9A.jpg",
+    "src": "https://cdn4.telesco.pe/file/MyGoBcK3LcghBeJsHC4inRwRCxb-TCPWW1XrvSBJeQSJpI7dqjGZn2JM2lbRMnV2l3nKQrGUIOHo8Vy9Kc7_mNNAhG3y0Z9pJ0aU-9OfTHuB8hqckdwLOd6wXRmEKHG2ZNAdq929cglfyfKsDO3CUxliHUbw3fSiSS4VyzbhxTnjM7ston7uDZoz4Iqzgmmn_sz6rATfJ-g34sVk_OO3Ckx9OUmYfcTwUqfLi5UDwb4RHJT9R3kbqfL2AHLrITun2sKNgEd4RIZwKwR6-AHOsQZG-TDVyV2nHczYsj8wutL48MPguZssNCp8rGEuhx-sopB1daHpSOq5lAaieKha2A.jpg",
     "link": "https://t.me/MSVgame/561",
     "text": "Начинаю делать заборы и расставлять по карте.\n\nТакже продолжаю улучшать управление машиной, карту, графику и прочие.",
     "date": "2026-11-21T13:38:35+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/X35y3sOrg4n7mHru819rv1cGX2QPAp5cURmGl-btogXtrIT9AuQJWEpZFjEDC_nzg5fNx7BPlITHqHYgI2DQIo5ICR8uhFuD4qUcWJnt3reIOrwgO8xEQM-qJZuMrim2IS0iprDJ97V1hlKsLg-Mae7WlYPQQxtRDTW3XnFTPfP_VRd3V0sjzcZzHGRtwCDGzWFgfkSVRIQWkGBWv2FW7htqFaVmt5x3dk0e8ZC_Gmq92oTj7H7Ol_N_cFY7PWRovbJ14Og7KZ4kaiJLnIfDh85m6FbLDyD00SuOh3qcukXKw9b675QoPS9fCLh-M5S_8mMLuans5_-XPNp-c2--rw.jpg",
+    "src": "https://cdn4.telesco.pe/file/Ffp5SOU-Ih5rEw30cbsTKKdkiMnzBa2oaB2KpvDTvpNP0vsUcGtVXFGItEQ0Io5KIKDVHuT2HzVI5YRuIkGHDwtGvdl21qkDUQH4I30CrkaPPwqFkSGxXdIAktw_erAE-rBlUgfVRRNYWwVKbhD-LlqXiGdW-AJ4lTlpyp3bTLxffYHT8TS16vBPq74MUJKZoQ3M1L3Y6DpuFaaIu41ME74LXQfbRI5kzEBYblvraEsYkn6MyOSKD2p_6Sr85BNgy8rR8rf_QHro6IUsH9Gexkrv5_oaREGpIIQsW2UlsO6EECxVpwWvBrNfKSWZo__Z0NxRQyCTV9CzmFWlONHb4w.jpg",
     "link": "https://t.me/MSVgame/562",
     "text": "Начинаю делать заборы и расставлять по карте.\n\nТакже продолжаю улучшать управление машиной, карту, графику и прочие.",
     "date": "2026-11-21T13:38:35+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/siYw598XHAmudLYH6Fc-huRsf2dt9nsAf9rQPkaikjLNwIQwUlHK3jMLHrXtab-1hWKwmnM6qKFN648UnJwvLgT9tcTFIu3VEMyznsSCguCsIcaMMQbzihEV6V0q2XoUa-L30rBgkpR5hdg1oQGg4l2cugE0cY_1sfyMYJQ_OxJkMJRbKGKXmB-sIht2ohCQ8R9lY6G1iVugTEviDrsEjtFb2DdaOCZ3t3_zZNX-B1OL0YvLybsMRg7MCBhzgmSuVGx1_kd0CpajC0pWSruURg-tAU4Waeanqx_LEHbgVOarx3g8Y-yjnvKIB2b3QcZQTHX35tTDiDE8URk-0iOrgw.jpg",
+    "src": "https://cdn4.telesco.pe/file/GFiBx4c06chr2co8jewzpZ1ZQIp9zQtlDqPqRyTZzFM1NvIGdh-CLw0tkNUwQ92w4qV3G7bDAg562Y2u8evPv1UM7bm5jkWy7NII9xFHgiYleC6JYOQNlcqHHud3Zp1lD9fuxeufaN1idmVbktvLc8zhtNkerg25XBqualJ-SFLHJZqCs7OksGowsrUOaqaLOwx7I8VZpiY1EUxft9dM1hPdTxf-_DEyaj8sXKV9b8UhA35YpCsr1CQ08pGhoCmAqah3gLSDSKBmgu6BZT5NSsY_PseaWcRUxbb1TSTQMfK4lCXQcNfw_adB-RosMv-A3cPdXQMws49AA0PdJjDwbA.jpg",
     "link": "https://t.me/MSVgame/563",
     "text": "Начинаю делать заборы и расставлять по карте.\n\nТакже продолжаю улучшать управление машиной, карту, графику и прочие.",
     "date": "2026-11-21T13:38:35+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/VmA1b1g4Xg2Yjwc4N9Ef_xP7gyJrCx8ndLCxxtYwSEIEhehf8xQorYVjAc1baHdAnGf03e2n9VGndUj3v4NabW1p98ZcbgtnqqZEB2dHFGMUMEaJn28wIl0NArdMMPmvUu_IEbiUYLM6RaGMZC0vF9zMF2G27qVpv-3wcg1sx2WCQMb9EQqTl4az7W3mBiSbjEJ9cTEgnVv24vn66Rgo0Y9NWULrBuUAOB81vgstJ6cHQ5qQMr7tRbOGVyeWx8olYYR3YMOGcz_VgHqjag7Dy8bTcU21b8fkEYppO1yoodG4cfAnge7RCQo9Jd0CczyNpK74hEDPL1Bs1W7oGFE6zQ.jpg",
+    "src": "https://cdn4.telesco.pe/file/VTWpIFQ1_6rWzRuyUMlTHzYgjtrEFybrz-o_h4918M4N0hjWQtHnx2dhR8N9Is8iyb9Y7Z-dSF7wFGafmDuZFAWzuh_B9clW1Db724tOuGGBCstpAEMvuwV8FuURVaRGvuBHII8_VpoH9PuT88EOzsdhsKPhbX2x63JE9NKg84ixojPhHfJ-3udTExt6IfHPP22dvLCVEkZiSm4zDGVqIQUWH3SVsVBMugeDBGlVcGfNfztXeECXrU5lkItOH1NRZQ7cTafpPSlzzSpJ3-UAuLM3RPzz6G7axx7pzEwmTJNwKwyLGm4k0veQzcaRVPw5OsYke0_YGAZtj0IT4gHDaQ.jpg",
     "link": "https://t.me/MSVgame/564",
     "text": "Начинаю делать заборы и расставлять по карте.\n\nТакже продолжаю улучшать управление машиной, карту, графику и прочие.",
     "date": "2026-11-21T13:38:35+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/Ry-ePW6NxFADoOUJMAT9vs9dTNxm_OATANWfHxsynNYkGL1MhN5pKKLegdzSzpoePy_LBsZ6HxiwmXgtFfxz2E6rIyQo1PpV6BnEP7Wgdy5i5-qeYHCuPJ0Hv_aj8l_1mA4W0KYiJ7SgiHlKUK2haRiw5PzvYyUzhxIf3zqPLQ7JHhqrxtpWDtbL5Ng_ccsvyod-5ZIH45DaUiP2ZcaiYQC9EcRo-PlGopEsVlOaUT_-wzuucLKb-hqhggXdu8Uz88E3SwEkMxnI9gonAR0mBuR7m5p17Vpu4FoFNmasDb6QLqfG5p0xe_ZF-zXiBzm8XNEwiVAucrqiopIhn1JKIg.jpg",
+    "src": "https://cdn4.telesco.pe/file/MosAjGPsr9ebSXmgBDKc9qbm8D2MEwdroIgYG-xmlnkIJJEPB6c2pI37Qk8LttTxDnuc1MWqI5I0x9lpm5e7zfFgxi5Lxbd7wStoiiB-CZE_Kscka80qKoB5whCWIr-e5V-OasRQI0fwGVLxvqt4Rm_OKzOm53XLpRm5Oi3v3VgcwLzDn80QyHgpn_lRCwYhBikTiqCKAJnMG7kpOHQnh0zOmgo1ESqTzRVhAuB0jXSANQWozKz1eQ2xyfIqz8dokg5gbkRC_Dotoa9siq8q0A0lXseqYx8XtjsCGMPTSUUtOiyb-2D28yibHxzNUj8ry3bfB6_5Ytxg6PX99DHxEw.jpg",
     "link": "https://t.me/MSVgame/565",
     "text": "Начинаю делать заборы и расставлять по карте.\n\nТакже продолжаю улучшать управление машиной, карту, графику и прочие.",
     "date": "2026-11-21T13:38:35+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/i7aWJ_lrBvJvJVcLRN99PLiH7JD81cd_hqddRxEtBFtSTrXzENIMPp5x6QqmfA2ekZp2J3kFfVqqA3ZbKffXkzoIGxUSt_U2yr1ABAKurtdkI8tTfEZfJf0-tq7cloNJTbckgWHvLes3xtmAbmG6_i0jgu101odISaCbcd0zEG53R2GFrn9jGLJx6VPFjVbjGAZd32VuFKzKgDtlKbyEwObs2qy_e8mePx_eitTIlmRxIL-3aEprSRAawCy1XAC2mdfaf2bQOTp3Zw4GkxHuodWbxPw73j8_S3FAW3tGC6PuJgQRfxIUosJakSQuYaxwkQot0NiK5B5tFJpem5cLJg.jpg",
+    "src": "https://cdn4.telesco.pe/file/jpoDrWZkM1m2PTKW8yEBXEHzj0sD_wc9Pz-KqpCz6LFPP4BZDkFdvTAjYYjVTYIv1mh7gODRnEE-3MNa7tqo-pX2kAsghA2Wuj4H-FZScT0MkgOFqzuCZrGXOPOzCcaihDXpNVvYNiUJs3UXb_YC6rW_g9sCrMiLyNH3AZ7y6TvrSDH9cOS4q-XttyAqMhAA0_JSDu8JSXPEN7m_vBb1ez3XkF2zlK-ZfafjkHxVwpHUDqlpi0tAGxdF6ilvebqO2ioMGzEX26Wy_Xn44mtjgzX_kGCeZ6DhdU0pyG-hRcwDlygHsMGoCLzis7yVDjVfqz-z7YQNmd-kOVuKY-tl9A.jpg",
     "link": "https://t.me/MSVgame/566",
     "text": "Начинаю делать заборы и расставлять по карте.\n\nТакже продолжаю улучшать управление машиной, карту, графику и прочие.",
     "date": "2026-11-21T13:38:35+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/BgNxD0-zRWTIXfAWhkaX1nhExzIghOBN-kRERihL3m1lim8px2MiYAHqlMD_R_dpg28AMqFOi42oVK-MJnXwf1ONiDBZ1AYE-2Qqh8Rdl23NShESDK_TObhDkVKbfEz6CsLF86ZpzxOd45DZAGpY56e8PvVi3Ht-HnN2J1kyWOM4sgcH1ECo7kyrRz3PZZjlyJSIq3f7xkf1Wauh-hHpGIZZK-0HAfmwY2Anstem4-Mu7p7BDGtZsb58VJSe69GiA_zubMWX2SlqtCcqkTLNOHfXiIaJetRTvajQ7Gml-S9MJN40ctjEwg5g0ShBL-ArPmx_p5Gp7m7aAFus0EiI2Q.jpg",
+    "src": "https://cdn4.telesco.pe/file/igJ3nqXbGB4G_KmASMOIu0HoBl-GDRDC6JtxYFbQoPkGgRLhivxXpZYYFgK869nVPbOuBbgjp4G3OAMej-wTwoYpy0qmakKHlViJqqGGeQArSJppojKz1rVrKSMTgjAFVENSj2yDJei7cME53KsSJOTqUclRqKoYJIE8yctE_RchfYfZzLj-gnP-Fn7FEx4EqJ6XiFIb-30jFiOdgS9B11_c7YTzvvm6VrZ_sXSXQqUW6B35iDWZ7GZemO2NeV5Tv8b1iEZx0IumvfFEdC9SEPPzx_5hg_D1wCdWVMqvzwWvFzQqTjd5XgnvtiWrbpY4SDHdNKkrCoVSDESMue_ECA.jpg",
     "link": "https://t.me/MSVgame/558",
     "text": "Начал работать над картой, натянул текстуру на Terrain, черчу дороги и расставляю примитивы.",
     "date": "2026-11-16T09:06:53+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/uI5gwNUEYvP_2pmnfazynDhr4d5yyA9UEmtShXAVlJhW6-3mQQdy31IIiZ0i9sY_xdW8GWdhG1OiN4GBZvvHqxMW8y3nzD-Os8f8tFEjOeUswUgE7_2LkKkulv-KOb-KG1fTO2To7WMXcdO9PfYQROdYKhLSsQzRuMJF59r6YUetHwnIKcOCaP1bZQlYwyMl1mbqlsU-EGewsvDqtFFV7zmCKTnCVId1RMS-jfMY-L71gksmbFqrSwv-gqoPbWcPEtMW_npR65GYKu_TB_uA9IefsSWsITKw7PwV_AHyPCmbjD6AYD2IcmbybxMJ0S9eTCaKIXEh16mS5XFHlY477w.jpg",
+    "src": "https://cdn4.telesco.pe/file/WvoJrlWZgkzmgIaFGQv0xnytOx982PtIc8efbiwhXY9JZFSPiLMrrhdTtfAmbkSbJQ_fLYYzdHk5XDdlS_-xroFYeb4oNme20dg4clAwX8WQbpuSR_MRKF4DZbCkWwumBkXyueKWNNenfLE5_mlYQRZLeC_ipQ99wdmewrN0CM1s3LbiOj5pT-4Ku7O-FxL-2JAHxEWV6j6esTCSDwODSg_ldjnxiQPpBbHwWRRMpYCs-YaJUrMk-ZwGX3QVqxJAZ7hMCERSAEMOspAMkCzj9KPUpSyM5Q96gXZijtSWmhZ2jCicXmBlQM95lnnGfQLtQ8VPSxi1jkmxWerOQ1bqYQ.jpg",
     "link": "https://t.me/MSVgame/559",
     "text": "Начал работать над картой, натянул текстуру на Terrain, черчу дороги и расставляю примитивы.",
     "date": "2026-11-16T09:06:53+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/hnZUCohZ9CUu3hQVsPM4yWOyf2zMcLjvlGsI3ADYpGGmVNfPCWwJqoF9_yRLwm6mHckQey4tPveK7pdCQfdKH0RlFRmotgaejcOyYxvP94uSG95ex_X-S8mBxhGZNZKrfT4Qf-jpWoCMP_K_SGOFQR_pO_ybojOG9B75Xxb0HwdyvnRQvUSATpbf22HGnQH09bUXgWPDtVWPZE0Pi6agbsuMiCyHRlDNRbRnA_S2kYJxh1PZXYgY2Ift4aosoZmC9qGxZxvUF6ho1RGnQyEKl9up1DRSa-u0li70Pmp_TIvehCmgLLb_nvumnY9lz_XVxYwUTAqrFcSKcetq4vDByQ.jpg",
+    "src": "https://cdn4.telesco.pe/file/nacEfZLgNa0Vts9fY4ffbQOP_0pB_CXrmNyf-FJl_7P_9YVOBQKwK1zYnjBkLItRSXicH-lHli2ZYomOd_wycduSHUkObUPfwj6gDh7Big9XNmjxe5q4gq7VgEOywtzmuCYmCvwrPjkttZ1_azTmF6Yk0JsOq2pW-BC3WfxrgEychezb5t7bXeYOdy3zhN_tWXFGNPcGT6HeuWA2yf1IHl4BOJbmQilfOdIwSHX9Tx0FbmI1zZujI3zioxCdKuDk1cgHRzuZrokheJtT_Er1ZWjv-D_fT50jr81GQnWn_3zYZlmLTP_-qRv08PODbs8ElPcg-iCNRI0trzUd2IbkZA.jpg",
     "link": "https://t.me/MSVgame/560",
     "text": "Начал работать над картой, натянул текстуру на Terrain, черчу дороги и расставляю примитивы.",
     "date": "2026-11-16T09:06:53+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/edwvA9Wl_qNr6XZtwKH5BpAFTK-1HuvamvfniAxLqN2Uf2614iU9SzMU3jNvsAMhpgL4AXfD8vtpxyiW9Hv5y5re5ro7CKH2_EDa3gCaCyON1R-RhfACQJZ8_zPjXGnna-GXPp5muCT2xtAX2mV0j7zoHMlVOTIePepFI3JZQu1T-GFRhuZy47i_nTRUnWEO6o1lB28qCKk0r3ldlo2J4Y9XVNQAiR1m5V9EU-4V3Wa0zh2YyJVJ0v00D-BjGdnjDEdvkL2PbGDHC3gPcs_4rxJnqkXaUJjOu7f0RP_0uxcouY0K9P2Z9Q5GMCt1FiqZFH466hKGaMzHuhVKF1yPWA.jpg",
+    "src": "https://cdn4.telesco.pe/file/W1Vef9xi4rRFWX3aqOkykTicqpsLzgAOhWTBmdBDAQs3pL7xUbu9gOirMC8dioN-OaT-4tsfbzItGB32MnxIst2rMjxUoUs8MFM-ISzrPlA-rd08QqZcqhzB-k_cY9Czfdjgl-_skxLb8P84decz1fatkv0-N_qbzk-YydyJ5NVLv6ZnuqbnyYTXbJgXjwAiCeFm_Ib4qMkpwAxNu9ut6BuZtIX3sfF4w8_tffteidwlDWw8Ij2XPkBRW39Vnz0wkl0HuYVemSwiLZVi-oM3S1XhHXaeQPjOu-FYA23n24ZfGYpe_1l3cMDDaCx-UW9KPTPlpXrkAdzYcN5kkmQoFA.jpg",
     "link": "https://t.me/MSVgame/556",
     "text": "Начал делать поломки двигателя и их звуки.\n\nТакже как и обещал начал делать редактор сохранений, он будет обычным html файлом который вы сможете открыть в браузере и там редактировать свои сохранения с удобным интерфейсом.",
     "date": "2026-11-11T06:29:43+00:00"
   },
   {
     "type": "image",
-    "src": "https://cdn4.telesco.pe/file/n_FVBwh9nbNB5TdmaM1DnQjizWFMR1Nc-AgFlubLbYUnKkw6wOUC1Ik3lJHRu-9RBpW8AKF6CgKwglq9Q1mccQ2Mx0mre8xZq9r0Bf6-vFBkylYKHl9RKgmQd3n2r6KeOTHR8XFWatWyQ61TY65wswcBGem9jkAbGYCqsO4OlsD8ms3i5KKb3YE2qLzK7XuxXdezb5OJWnbWa11JAy04nd4Oe2SdPxF1sAxuwb9TF8hi4k4ZZ2s0bV5ugKO7Pusjdmt29iySeywy2u52mX5jXYXkiHmuUGwwccxWRnFmIfJyLDDg7mrJl-pK3He6SXnJmt9PoIYV7NGdYdcyZxZTAQ.jpg",
+    "src": "https://cdn4.telesco.pe/file/VVygllu5MfPWjGrw2fb3jAR_m104xWle1AA3EqhTmVE_GO-q-BSsnBrEV2TBDhlxI0GeMWsLCcmvkGNQ5PgjlPjrzH3WFMRjuZ5SmYUMvTWuWzYYjWsjd2WF3dF_tDKnFARy7nBUv3O57EKIAaJYYFJiR1XDP8ZqWoF-v3KDUJEbRjx0D_apFkPPM2W4pTnc6-q5g8BvqrYLwK9In49Y85qQ8_QWJcigaPTstXmESIQOR-rWiNtaqWxZQs_W6DNCfVUmdIUIql6JiEBVlhaVTy-1Gm777BFTfogEOEF5pJQ6Zw4pzvWE-jLi7m7EqUEOKG46GqS4e44MA5j_ieLO5Q.jpg",
     "link": "https://t.me/MSVgame/557",
     "text": "Начал делать поломки двигателя и их звуки.\n\nТакже как и обещал начал делать редактор сохранений, он будет обычным html файлом который вы сможете открыть в браузере и там редактировать свои сохранения с удобным интерфейсом.",
     "date": "2026-11-11T06:29:43+00:00"
   },
   {
     "type": "video",
-    "src": "https://cdn4.telesco.pe/file/6a2af75f4e.mp4?token=UGKgkUmHFZcgsksozDnZVe4-fdBnP05sndI3EqSdVes5LbB3qMyzXu6PrnNz9exaxJynpqqaVO7lQsq0kX_0arJJDUEE7_AxxP5oUOmnycRWuwjlWakxbRqUyLWblR6roLl3teXR7Lbm1BWUf9vVcSKe5OrIkFhtQ1H5EbboPEF8s7tRnh-9cq0TTnknXutkeWRZLTJQf5xYTOMMGfaDrWVLciplA1DHUe1-fhDB86514hlERYGWZdGH6oUWFAdGxbFctNoXpgytc7yE1WwXaiGsVymVpR732o0wRhspiRFjxtVxnrRkb_6xuPbEJTqGLOHKXsKNBgSen_M30NJ7sQ",
-    "poster": "https://cdn4.telesco.pe/file/bKxuXoj3Rgbhckyz9bLtf3vM4fxmGNjzmcH7FrgX5sZCOu9P7B2xNXqbD3cNf5S7On7q5ghTSTFvKs8j_qfUCkEVAYQEV-ee4DtOH95xOE70jDmspIEKW8P2uQwzeGTURsdhOXnaDo3_Ycaa5qR_BZBYofTMk5qTzkGUQ1F6UjIpQpcCEo5a7M5ZYdcveLf53MPf8FSlKRA3cdYlhoZSVXJ5xDB_nZidsie7HzAFniuO5eu_9JYELMAjHr60COp6HoF_s_-ZHkI0N4nRA7D3_5dPepUwsrXgtKLiQYk39MhatJFuS3aRZae6NyeFdqz3ZBh2LH3OuEFh45P3eisDMA",
+    "src": "https://cdn4.telesco.pe/file/6a2af75f4e.mp4?token=ZRoklwcLMiLz5YbdbFYK2a_l85QcaufQRoSJrPvkNV1gffxPpA3zbXRRj98BhC4aPYBEe4SkvR6G3EURWCbwERUmgoYjTZ-ytzQIdqhOHVDQTSIMZdHLaSHuW7HIXoswb0zE06Qq_INtw-R6RvltSipHnK93zlfGAkXiCFa4rgehV6seGxJq3KwVZzw25QzgBsQJ7g8KfNV6VlvN2CbbvZcLXEwxUrSbY5Zs-QXWslVyF_D8e9fgx6vMwjdanUAkD6iG3H-lBQuNrMRic0EOrdfvTh7aynZuGcHMUNp-Bw4mPcmjylX-6RCta0eIVLcMWbcnXz0qOHnHnfiQ-3S6vQ",
+    "poster": "https://cdn4.telesco.pe/file/WOhzJ-xHe_TOVTKonOfDBJHSjZZ3ypXBYFMDReqyx_2BLes_qXHSB2YaNpaDFafj7HVi3fvLq8Ppn5auJmxNRhI91oAELUSzbbDMv-c86bZFJBu5X0neHiyz9QLF7CFTK35qGUwX4qKQR4Km7QBjZCHgbuwpsJptowc6Nd0ndP7zC1BS_U7Ope6lol7kfDdXS6jfj6eSdYvIsuw70XfJmIYpJWiBOKrDKqH7fGPNfPcY85hyX8DrgpeqvrhnuvGBTOazGR7XnYsmOzsGQTSxw6axOHTYzafCsTWAw1LhQTAiadWY3FtpWqjRgrCuUs031ZlnH8YQpQROCVD103_aNA",
     "link": "https://t.me/MSVgame/554",
     "text": "Вот один из постов на Boosty. Там я показываю много подобного эксклюзивного контента, и вы получаете его намного раньше чем где-либо.\n\nПоэтому если-кого либо заинтересовало можете купить подписку всего за 150 рублей - https://boosty.to/koluchin6",
     "date": "2026-11-07T14:21:22+00:00"
   },
   {
     "type": "video",
-    "src": "https://cdn4.telesco.pe/file/a041115ef5.mp4?token=JVsVI2xaViXDlQ8VSq-Pq6m4z3rLJfCiQDja32Ci3mtLFw_RdhhWliqDbYEToNYBCz3WYsJUtk-z2c3MlxRw-G31bOhvIHpUr2w2OBBniu_tZ0sxUefkjgIz1MUQoiTvQpKoSzGpkXGmHmgKZ8g8aQ2Q_OmSVxFtBIjT6XNJgk7Us7HngCbVOgCy_Vzuw6UcvsSVcHai88Qe8LpqvSdScFm6V2MKFLhW8Si68rvZ3116d8zVGhu6fdHJJFHM8iQus6_fmGIj47k_BvQ1cqhoiUGhzgZYM-ujqM_krHF6NKNDEthUA7TMkTdRqp75qjM6bES3nSO_f8g1DhxybvpKcQ",
-    "poster": "https://cdn4.telesco.pe/file/IV-wCHr8b_oQXhfLVizE6jNdz50aUglBaATYSzGbj_DymElJnCPx_S-BdIdoLUBIz1GH1rHivO_qyz4_4S7fFmsA2lAvAZsRdDEXpg0eB5kzcGx0NlSVvdnlW4SS_qDgnNPAP7a1g0LcGQIfbRoV86nLPeiMq1Plnk79_pffvEYt8Ic9emsojZdc3llzdaGNyMvQl0lT2abSzqTltKDZeDhuhGZb5FAo9bw8rwtQWsoIkHn7mt8OyQwv1ssdCFhxMRV1_UymvblHSAYTlYqezwr8KseEW-b_cWK_rH71aWhmtPdeQXMK-vaxUDi2FUKWx4fPk3AkG06rqnxPZoe4rg",
+    "src": "https://cdn4.telesco.pe/file/a041115ef5.mp4?token=oYAwaZJUYJQIzh1kPVOTy6Iq0Fd0MZb2RdeIjn1PUWAIJKRCnS71tTgh4tHNTzoiU2KNo0zEE3i6dciUdMifZV_SIpL0_NUtpt76roBVjgr9J3VHFQ842TgICje1fcoe9KOVOnCi91UAin-0IVu0RxS9r5e_9H10qke8c3-mVl3hNAryj3cVu9QwtNjz1LI49lWewvjcAv2-kGM99D2OMs2UYDlJq14n_wFX0rOzuXT1HLsBSoy6xzbitkJ8wgAQ2Nk8dAERLzB-lIVUZSZDgPPSdJ5JJRvwOnJzXPEcEddCMYMjZoNHsuWwDUex8hIVV713S8ly4oWqSF2MY64BKw",
+    "poster": "https://cdn4.telesco.pe/file/efHz4cfW5hjMydt-iROpj8EFSglR7Gb0r8bJL9tdvW2slJROL0psESB3VzBI_6Co5Md6-MkYR-0xWOy052pYKU55eDDmfUfgp4XVJ88zxAl5Tdl_rhkqNJb27MjjhZpwCMEe7lQ0i-gkVb65-FiNEatt1fO8BfJsgN4FtEhMHZF0wjKwKZWSjrd7_2Fn8SGMpICgwt54P4A4bWSSsrpck8OGb-dlbwR0H8nixDl-BVtNPOsB592lK3kmKlJj998Htz_VKqgi4mJin2g2YDYU7bdpz64Ovjd-b1DJ97qiQqdxwSyrHKBBv43v4czzzM-U9_lEflwujOfpQbx9PGMtXw",
     "link": "https://t.me/MSVgame/551",
     "text": "За последние дни добавлено:\n\n● Добавлены динамические облака, а также отображение времени и температуры.\n● Добавлена механика затягивания клемм с эффектом искрения при нарушении порядка подключения.\n● Добавлена система прокладки проводки.\n● Добавлена возможность запуска двигателя (запуск блокируется при отсутствии необходимых деталей и технических жидкостей).\n● Добавлен износ деталей при работе двигателя.\n● Добавлена температура двигателя \n● Улучшена система сохранения.\n\nВ общем работа над игрой активно ведется, и становиться все ближе к первому альфа-тесту.",
     "date": "2026-11-05T13:26:03+00:00"

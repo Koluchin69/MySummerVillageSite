@@ -181,7 +181,7 @@ window.MSV_EN = {
   q_contact: 'How do I contact the developer?',
   a_contact: 'Message them on Telegram: <a href="https://t.me/Koluchin6" target="_blank" rel="noopener">@Koluchin6</a>.',
   q_support: 'How can I support the game?',
-  a_support: 'Send a donation or subscribe on <a href="https://boosty.to/koluchin6" target="_blank" rel="noopener">Boosty</a>. Everyone who helped is on the <a href="./#donors">hall of fame</a>.',
+  a_support: 'Send a donation or subscribe on <a href="https://boosty.to/koluchin6" target="_blank" rel="noopener">Boosty</a>. Everyone supporting the game on Boosty is thanked in the <a href="./#donors">hall of fame</a>.',
   faq_ask: 'Didn’t find the answer? <a href="https://t.me/MSVchatt" target="_blank" rel="noopener">Ask in the player chat</a>.',
 
   road_title: 'Roadmap',

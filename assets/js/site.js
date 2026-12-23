@@ -312,7 +312,7 @@
   if (donors && window.DONORS) {
     var people = window.DONORS.slice().sort(function (a, b) { return b.sum - a.sum; });
     var paintDonors = function () {
-      $('[data-donors-top]').textContent = MSV.t('Топ-' + people.length + ' донатеров на Boosty.', 'Top ' + people.length + ' supporters on Boosty.');
+      $('[data-donors-top]').textContent = MSV.t('Топ-' + people.length + ' на Boosty.', 'Top ' + people.length + ' supporters on Boosty.');
       var row = function (d, i) {
         return [el('span', { className: 'place', textContent: i + 1 }), el('span', { className: 'who', textContent: d.name }), el('span', { className: 'sum', textContent: d.sum + ' ₽' })];
       };

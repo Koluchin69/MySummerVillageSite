@@ -85,7 +85,7 @@ window.MSV_EN = {
   chore_3: 'Find the right part',
 
   shots_h: 'Fresh screenshots',
-  shots_p: 'From the developer’s Telegram channel, updated every hour.',
+  shots_p: 'From the developer’s Telegram channel, updated automatically several times a day.',
   news_h: 'What’s new',
   news_all: 'All news',
   donors_h: 'Hall of fame',
@@ -135,7 +135,7 @@ window.MSV_EN = {
   ready_all: 'Full roadmap',
 
   news_title: 'News',
-  news_lead: 'Straight from the developer’s Telegram channel, updated every hour. Posts are in Russian.',
+  news_lead: 'Straight from the developer’s Telegram channel, updated automatically several times a day. Posts are in Russian.',
 
   faq_h: 'Questions',
   faq_g1: 'About the game',

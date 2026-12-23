@@ -17,7 +17,6 @@ window.DONORS = [
   { name: 'slepkof', sum: 486 },
   { name: 'Макс Некрасов', sum: 450 },
   { name: 'blazer1878', sum: 450 },
-  { name: 'рикки', sum: 397 },
   { name: 'Lorenzo Forbes', sum: 225 },
   { name: 'Ахтун Злюкин', sum: 221 },
   { name: 'Krytaya Satsuma', sum: 100 },
